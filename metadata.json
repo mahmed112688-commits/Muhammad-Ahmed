@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Racing 3D",
+  "description": "A fast-paced, mobile-friendly 3D arcade highway racing game featuring sculpted sports cars, AI opponents, traffic, nitro boost, garage customization, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
